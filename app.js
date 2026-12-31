@@ -30,7 +30,7 @@ function renderProfile(profile) {
   $("#district-header").innerHTML = `<div><p class="eyebrow">District profile · ${escaped(profile.county_name || "New Jersey")}</p><h2>${escaped(profile.district_name)}</h2><p>${escaped(profile.district_code)} · ${profile.latest_eligible ? "Verified regular operating district" : "Outside the 2025 modeled cohort"}</p></div><span class="section-tag">Reported data, not a quality ranking</span>`;
   const values = [
     ["2025 observed math rate", current?.weighted_math_rate == null ? "—" : number(current.weighted_math_rate,1)+"%", "Observed grades only"],
-    ["2025 low-income share", current?.low_income_pct == null ? "—" : number(current.low_income_pct,1)+"%", "From NJ School Performance Reports"],
+    ["2025 low-income share", current?.low_income_pct == null ? "—" : number(current.low_income_pct,1)+"%", "NJ School Performance Reports"],
     ["2025 enrollment", number(current?.total_enrollment), "Fall district count"],
     ["Context model estimate", profile.model_estimate_2025 == null ? "—" : number(profile.model_estimate_2025,1)+"%", "Retrospective forest model"],
   ];
